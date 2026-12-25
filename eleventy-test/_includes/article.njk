@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{{ title }} | Christine</title>
+
+    <link rel="stylesheet" href="/style.css">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a href="/" class="site-logo">WELCOME</a>
+
+        <nav class="site-nav">
+            <a href="/about/">About</a>
+            <a href="/writing/" class="active">Writing</a>
+            <a href="/projects/">Projects</a>
+        </nav>
+    </header>
+
+    <main>
+        <article class="full-article">
+
+<p class="writing-category">
+    {{ category }} · {{ date | fullDate }}
+</p>
+
+<h1 class="article-title">{{ title }}</h1>
+
+
+            <div class="article-content">
+                {{ content | safe }}
+            </div>
+
+            <a href="/writing/" class="read-more">
+                ← Back to Writing
+            </a>
+
+        </article>
+    </main>
+
+</body>
+</html>

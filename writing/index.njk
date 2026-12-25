@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Writing | Christine</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" type="image/svg+xml" href="../welcome/favicon.svg">
+</head>
+
+<body>
+    <header class="site-header">
+        <a href="../" class="site-logo" aria-current="page">
+            WELCOME<span></span>
+        </a>
+
+        <nav class="site-nav">
+            <a href="../about">About</a>
+            <a href="../writing" class="active" aria-current="page">Writing</a>
+            <a href="../projects">Projects</a>
+        </nav>
+    </header>
+
+    <main>
+     <section class="writing-page">
+
+    <h1>Things I've Written.</h1>
+
+    <p class="page-intro">
+        A collection of thoughts, reflections,
+        and things I'm learning along the way. (still developing)
+    </p>
+
+<div class="writing-list">
+
+    {% for post in collections.writing | reverse %}
+
+    <article class="writing-item">
+
+        <p class="writing-category">
+            {{ post.data.category }}
+            · {{ post.date | date }}
+        </p>
+
+        <h2>
+            <a href="{{ post.url }}" class="article-link">
+                {{ post.data.title }}
+            </a>
+        </h2>
+
+        <p>
+            {{ post.data.description }}
+        </p>
+
+    </article>
+
+    {% endfor %}
+
+</div>
+
+</section>
+    </main>
+</body>
+</html>

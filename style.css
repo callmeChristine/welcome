@@ -70,7 +70,7 @@ section {
 .site-logo {
     font-size: 22px;
     font-weight: 800;
-    color: var(--ivory);
+    color: var(--lime);
     text-decoration: none;
 }
 
@@ -269,6 +269,15 @@ a.read-more:focus-visible {
     color: var(--lemon);
     outline: 2px solid var(--lemon);
     outline-offset: 4px;
+}
+
+/* Individual article title */
+
+.full-article .article-title 
+{    font-size: 28px;
+    line-height: 1.4;
+    margin-top: 12px;
+    margin-bottom: 32px;
 }
 
 /* =====================================

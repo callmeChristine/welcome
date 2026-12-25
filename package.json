@@ -1,0 +1,25 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "My personal website and digital playground",
+  "main": "index.js",
+"scripts": {
+    "build": "eleventy",
+    "dev": "eleventy --serve"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/callmeChristine/welcome.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/callmeChristine/welcome/issues"
+  },
+  "homepage": "https://github.com/callmeChristine/welcome#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.2.0"
+  }
+}
