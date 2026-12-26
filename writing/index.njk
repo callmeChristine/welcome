@@ -49,7 +49,11 @@
         </h2>
 
         <p>
-            {{ post.data.description }}
+    {% if post.data.description %}
+        {{ post.data.description }}
+    {% else %}
+        {{ post.templateContent | preview }}
+    {% endif %}
         </p>
 
     </article>

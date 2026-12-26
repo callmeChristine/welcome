@@ -5,7 +5,7 @@ category: "REFLECTION"
 tags: writing
 layout: article.njk
 permalink: "/writing/week-13/index.html"
-description: "A reflection on teamwork, collaboration and learning to trust others."
+description: 
 ---
 
 This week was supposed to be a holiday, but I just can't rest knowing there are still two group reports to finish and four exams in three weeks.

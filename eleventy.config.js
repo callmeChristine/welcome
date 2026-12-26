@@ -33,6 +33,23 @@ eleventyConfig.addFilter("fullDate", (dateObj) => {
         timeZone: "UTC"
     }).format(dateObj);
 });
+// Generate automatic article previews
+eleventyConfig.addFilter("preview", (content) => {
+    if (!content) return "";
+
+    const plainText = content
+        .replace(/<[^>]*>/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+
+    const maxLength = 160;
+
+    if (plainText.length <= maxLength) {
+        return plainText;
+    }
+
+    return plainText.slice(0, maxLength).trimEnd() + "...";
+});
 
     // 5. Configure Eleventy folders
     return {
