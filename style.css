@@ -70,7 +70,7 @@ section {
 .site-logo {
     font-size: 22px;
     font-weight: 800;
-    color: var(--ivory);
+    color: var(--lime);
     text-decoration: none;
 }
 
@@ -271,6 +271,89 @@ a.read-more:focus-visible {
     outline-offset: 4px;
 }
 
+/* Individual article title */
+
+.full-article .article-title 
+{    font-size: 28px;
+    line-height: 1.4;
+    margin-top: 12px;
+    margin-bottom: 32px;
+}
+/* =====================================
+   ARTICLE READING EXPERIENCE
+   ===================================== */
+
+/* Main article container */
+.full-article {
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+/* Article body */
+.article-content {
+    font-size: 18px;
+    line-height: 1.9;
+    overflow-wrap: break-word;
+}
+
+/* Paragraphs */
+.article-content p {
+    margin-bottom: 28px;
+}
+
+/* Section headings */
+.article-content h2 {
+    font-size: 26px;
+    line-height: 1.4;
+    margin-top: 56px;
+    margin-bottom: 20px;
+    color: var(--lime);
+}
+
+/* Subheadings */
+.article-content h3 {
+    font-size: 21px;
+    line-height: 1.5;
+    margin-top: 36px;
+    margin-bottom: 16px;
+}
+
+/* Lists */
+.article-content ul,
+.article-content ol {
+    padding-left: 28px;
+    margin-bottom: 28px;
+}
+
+.article-content li {
+    margin-bottom: 10px;
+}
+
+/* Quotations */
+.article-content blockquote {
+    border-left: 3px solid var(--lime);
+    padding-left: 24px;
+    margin: 36px 0;
+    color: var(--ivory);
+    font-style: italic;
+}
+
+/* Links inside articles */
+.article-content a {
+    color: var(--lime);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.article-content a:hover {
+    color: var(--lemon);
+}
+
+/* Back to Writing link */
+.full-article > .read-more {
+    margin-top: 48px;
+}
+
 /* =====================================
    6. PROJECTS PAGE
    ===================================== */
@@ -363,6 +446,28 @@ a.read-more:focus-visible {
         align-items: flex-start;
         flex-direction: column;
     }
+    /* Mobile article typography */
+.full-article .article-title {
+    font-size: 26px;
+}
+
+.article-content {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.article-content p {
+    font-size: 16px;
+}
+
+.article-content h2 {
+    font-size: 23px;
+    margin-top: 40px;
+}
+
+.article-content h3 {
+    font-size: 19px;
+}
 }
 /* =====================================
    11. INLINE TEXT LINKS

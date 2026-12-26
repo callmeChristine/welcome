@@ -1,0 +1,11 @@
+# Installed dependencies
+node_modules/
+
+# Generated website
+_site/
+
+# macOS files
+.DS_Store
+
+# Local backup of the original Writing page
+/writing/index.backup
