@@ -6,3 +6,6 @@ _site/
 
 # macOS files
 .DS_Store
+
+# Local backup of the original Writing page
+/writing/index.backup

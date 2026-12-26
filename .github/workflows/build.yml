@@ -34,7 +34,9 @@ jobs:
         run: npm ci
 
       - name: Build Eleventy website
-        run: npx @11ty/eleventy
+        run: |
+          rm -rf _site
+          npx @11ty/eleventy
 
       - name: Configure GitHub Pages
         if: github.ref == 'refs/heads/main'
