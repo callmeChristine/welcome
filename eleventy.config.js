@@ -51,12 +51,13 @@ eleventyConfig.addFilter("preview", (content) => {
     return plainText.slice(0, maxLength).trimEnd() + "...";
 });
 
-    // 5. Configure Eleventy folders
-    return {
-        dir: {
-            input: ".",
-            includes: "eleventy-test/_includes",
-            output: "_site"
-        }
-    };
+// 5. Configure Eleventy folders and production URLs
+return {
+    pathPrefix: "/welcome/",
+    dir: {
+        input: ".",
+        includes: "eleventy-test/_includes",
+        output: "_site"
+    }
+};
 }

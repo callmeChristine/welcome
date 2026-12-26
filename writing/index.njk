@@ -4,20 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Writing | Christine</title>
-<link rel="stylesheet" href="../style.css">
-<link rel="icon" type="image/svg+xml" href="../welcome/favicon.svg">
+<link rel="stylesheet" href="{{ '/style.css' | url }}">
+<link rel="icon" type="image/svg+xml" href="{{ '/favicon.svg' | url }}">
 </head>
 
 <body>
     <header class="site-header">
-        <a href="../" class="site-logo" aria-current="page">
+        <a href="{{ '/' | url }}" class="site-logo">
             WELCOME<span></span>
         </a>
 
-        <nav class="site-nav">
-            <a href="../about">About</a>
-            <a href="../writing" class="active" aria-current="page">Writing</a>
-            <a href="../projects">Projects</a>
+       <nav class="site-nav">
+    <a href="{{ '/about/' | url }}">About</a>
+    <a href="{{ '/writing/' | url }}" class="active" aria-current="page">Writing</a>
+    <a href="{{ '/projects/' | url }}">Projects</a>
         </nav>
     </header>
 
@@ -43,10 +43,10 @@
         </p>
 
         <h2>
-            <a href="{{ post.url }}" class="article-link">
-                {{ post.data.title }}
-            </a>
-        </h2>
+    <a href="{{ post.url | url }}" class="article-link">
+        {{ post.data.title }}
+    </a>
+    </h2>
 
         <p>
     {% if post.data.description %}
