@@ -1,6 +1,11 @@
 /* ========================================
-   CHRISTINE'S PERSONAL WEBSITE
-   Colour Palette
+   CALLMECHRISTINE
+   Personal Website Stylesheet
+   ======================================== */
+
+
+/* ========================================
+   1. COLOUR PALETTE
    ======================================== */
 
 :root {
@@ -11,8 +16,9 @@
     --muted-green: #547366;
 }
 
+
 /* ========================================
-   1. GENERAL STYLING
+   2. GENERAL STYLING
    ======================================== */
 
 * {
@@ -51,8 +57,9 @@ section {
     scroll-margin-top: 24px;
 }
 
+
 /* ========================================
-   2. HEADER & NAVIGATION
+   3. HEADER & NAVIGATION
    ======================================== */
 
 .site-header {
@@ -65,7 +72,7 @@ section {
     margin-bottom: 80px;
 }
 
-/* Home logo */
+/* Website logo */
 
 .site-logo {
     font-size: 22px;
@@ -111,9 +118,12 @@ section {
     border-bottom: 2px solid var(--lime);
 }
 
+
 /* ========================================
-   3. HOMEPAGE HERO
+   4. HOMEPAGE
    ======================================== */
+
+/* Hero section */
 
 .hero {
     padding: 40px 0 80px;
@@ -137,8 +147,20 @@ section {
     -webkit-box-decoration-break: clone;
 }
 
+/* Homepage About preview */
+
+.home-about {
+    margin-top: 80px;
+    margin-bottom: 100px;
+}
+
+.home-about p {
+    max-width: 600px;
+}
+
+
 /* ========================================
-   4. ABOUT PAGE
+   5. ABOUT PAGE
    ======================================== */
 
 #about {
@@ -155,6 +177,7 @@ section {
     display: flex;
     align-items: baseline;
     flex-wrap: wrap;
+
     gap: 12px 24px;
     margin-bottom: 32px;
 }
@@ -171,52 +194,11 @@ section {
     margin: 0;
 }
 
-/* HOMEPAGE ABOUT PREVIEW */
 
-.home-about {
-    margin-top: 80px;
-    margin-bottom: 100px;
-}
+/* ========================================
+   6. WRITING PAGE
+   ======================================== */
 
-.home-about p {
-    max-width: 600px;
-}
-
-/* HYPERLINKS */
-
-/* Normal and visited links */
-
-a.read-more,
-a.read-more:link,
-a.read-more:visited {
-    display: inline-block;
-    color: var(--lime);
-    background-color: transparent;
-    font-size: 18px;
-    font-weight: bold;
-    text-decoration: underline;
-    text-underline-offset: 5px;
-    padding: 6px 8px;
-    border-radius: 4px;
-    transition: color 0.2s ease;
-}
-
-/* Subtle hover effect */
-
-a.read-more:hover {
-    color: var(--lemon);
-    background-color: transparent;
-}
-a.read-more:focus-visible {
-    color: var(--lemon);
-    background-color: transparent;
-    outline: 2px solid var(--lemon);
-    outline-offset: 4px;
-}
-
-/* =====================================
-   5. WRITING PAGE
-   ===================================== */
 .writing-page {
     max-width: 760px;
 }
@@ -227,16 +209,86 @@ a.read-more:focus-visible {
     margin-bottom: 60px;
 }
 
+
+/* ========================================
+   7. CATEGORY FILTERS
+   ======================================== */
+
+/* Filter container */
+
+.category-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 48px;
+}
+
+/* Filter buttons */
+
+.category-filter {
+    background: transparent;
+    color: var(--ivory);
+
+    border: 1px solid var(--muted-green);
+    border-radius: 24px;
+
+    padding: 8px 16px;
+
+    font-family: inherit;
+    font-size: 14px;
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Hover effect for unselected buttons */
+
+.category-filter:not(.active):hover {
+    border-color: var(--lime);
+    color: var(--lime);
+}
+
+/* Selected category */
+
+.category-filter.active {
+    background-color: var(--lime);
+    border-color: var(--lime);
+    color: var(--forest);
+    font-weight: bold;
+}
+
+/* Keyboard accessibility */
+
+.category-filter:focus-visible {
+    outline: 2px solid var(--lemon);
+    outline-offset: 4px;
+}
+
+
+/* ========================================
+   8. WRITING LIST
+   ======================================== */
+
 .writing-list {
     display: flex;
     flex-direction: column;
     gap: 48px;
 }
 
+/* Individual writing entries */
+
 .writing-item {
     border-bottom: 1px solid var(--muted-green);
     padding-bottom: 36px;
 }
+
+/* Hide articles that do not match the filter */
+
+.writing-item[hidden] {
+    display: none;
+}
+
+/* Article category and publication date */
 
 .writing-category {
     color: var(--lime);
@@ -245,14 +297,20 @@ a.read-more:focus-visible {
     letter-spacing: 2px;
 }
 
+/* Article titles */
+
 .writing-item h2 {
     margin-top: 12px;
     margin-bottom: 12px;
 }
 
+/* Article previews */
+
 .writing-item p {
     margin-bottom: 16px;
 }
+
+/* Article links */
 
 .article-link,
 .article-link:visited {
@@ -271,25 +329,29 @@ a.read-more:focus-visible {
     outline-offset: 4px;
 }
 
-/* Individual article title */
 
-.full-article .article-title 
-{    font-size: 28px;
-    line-height: 1.4;
-    margin-top: 12px;
-    margin-bottom: 32px;
-}
-/* =====================================
-   ARTICLE READING EXPERIENCE
-   ===================================== */
+/* ========================================
+   9. INDIVIDUAL ARTICLES
+   ======================================== */
 
 /* Main article container */
+
 .full-article {
     max-width: 680px;
     margin: 0 auto;
 }
 
+/* Article title */
+
+.full-article .article-title {
+    font-size: 28px;
+    line-height: 1.4;
+    margin-top: 12px;
+    margin-bottom: 32px;
+}
+
 /* Article body */
+
 .article-content {
     font-size: 18px;
     line-height: 1.9;
@@ -297,11 +359,13 @@ a.read-more:focus-visible {
 }
 
 /* Paragraphs */
+
 .article-content p {
     margin-bottom: 28px;
 }
 
 /* Section headings */
+
 .article-content h2 {
     font-size: 26px;
     line-height: 1.4;
@@ -311,6 +375,7 @@ a.read-more:focus-visible {
 }
 
 /* Subheadings */
+
 .article-content h3 {
     font-size: 21px;
     line-height: 1.5;
@@ -319,6 +384,7 @@ a.read-more:focus-visible {
 }
 
 /* Lists */
+
 .article-content ul,
 .article-content ol {
     padding-left: 28px;
@@ -330,6 +396,7 @@ a.read-more:focus-visible {
 }
 
 /* Quotations */
+
 .article-content blockquote {
     border-left: 3px solid var(--lime);
     padding-left: 24px;
@@ -339,6 +406,7 @@ a.read-more:focus-visible {
 }
 
 /* Links inside articles */
+
 .article-content a {
     color: var(--lime);
     text-decoration: underline;
@@ -350,13 +418,15 @@ a.read-more:focus-visible {
 }
 
 /* Back to Writing link */
+
 .full-article > .read-more {
     margin-top: 48px;
 }
 
-/* =====================================
-   6. PROJECTS PAGE
-   ===================================== */
+
+/* ========================================
+   10. PROJECTS PAGE
+   ======================================== */
 
 .projects-page {
     max-width: 760px;
@@ -368,10 +438,14 @@ a.read-more:focus-visible {
     gap: 48px;
 }
 
+/* Individual projects */
+
 .project-item {
     border-bottom: 1px solid var(--muted-green);
     padding-bottom: 36px;
 }
+
+/* Project categories */
 
 .project-category {
     color: var(--lime);
@@ -380,18 +454,92 @@ a.read-more:focus-visible {
     letter-spacing: 2px;
 }
 
+/* Project titles */
+
 .project-item h2 {
     margin-top: 12px;
     margin-bottom: 12px;
 }
 
+/* Project descriptions */
+
 .project-item p {
     margin-bottom: 16px;
 }
 
-/* MOBILE RESPONSIVENESS */
+
+/* ========================================
+   11. REUSABLE LINKS
+   ======================================== */
+
+/* Read More and Back to Writing links */
+
+a.read-more,
+a.read-more:link,
+a.read-more:visited {
+    display: inline-block;
+    color: var(--lime);
+    background-color: transparent;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    text-decoration: underline;
+    text-underline-offset: 5px;
+
+    padding: 6px 8px;
+    border-radius: 4px;
+
+    transition: color 0.2s ease;
+}
+
+a.read-more:hover {
+    color: var(--lemon);
+    background-color: transparent;
+}
+
+a.read-more:focus-visible {
+    color: var(--lemon);
+    background-color: transparent;
+    outline: 2px solid var(--lemon);
+    outline-offset: 4px;
+}
+
+/* Inline text links */
+
+a.inline-link,
+a.inline-link:visited {
+    color: var(--ivory);
+    font-weight: normal;
+
+    text-decoration: underline;
+    text-decoration-color: var(--lime);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+
+    background-color: transparent;
+    transition: color 0.2s ease;
+}
+
+a.inline-link:hover {
+    color: var(--lemon);
+    text-decoration-color: var(--lemon);
+}
+
+a.inline-link:focus-visible {
+    color: var(--lemon);
+    outline: 2px solid var(--lemon);
+    outline-offset: 3px;
+}
+
+
+/* ========================================
+   12. MOBILE RESPONSIVENESS
+   ======================================== */
 
 @media (max-width: 600px) {
+
+    /* General layout */
 
     body {
         margin: 32px auto;
@@ -410,6 +558,8 @@ a.read-more:focus-visible {
         font-size: 16px;
     }
 
+    /* Header and navigation */
+
     .site-header {
         align-items: flex-start;
         flex-direction: column;
@@ -425,6 +575,8 @@ a.read-more:focus-visible {
         font-size: 15px;
     }
 
+    /* Homepage */
+
     .hero {
         padding: 20px 0 40px;
     }
@@ -438,60 +590,52 @@ a.read-more:focus-visible {
         margin-bottom: 60px;
     }
 
-    .page-intro {
-        font-size: 18px;
-    }
+    /* About page */
 
     .about-heading {
         align-items: flex-start;
         flex-direction: column;
     }
-    /* Mobile article typography */
-.full-article .article-title {
-    font-size: 26px;
-}
 
-.article-content {
-    font-size: 16px;
-    line-height: 1.8;
-}
+    /* Writing page */
 
-.article-content p {
-    font-size: 16px;
-}
+    .page-intro {
+        font-size: 18px;
+    }
 
-.article-content h2 {
-    font-size: 23px;
-    margin-top: 40px;
-}
+    /* Category filters */
 
-.article-content h3 {
-    font-size: 19px;
-}
-}
-/* =====================================
-   11. INLINE TEXT LINKS
-   ===================================== */
+    .category-filters {
+        gap: 8px;
+        margin-bottom: 36px;
+    }
 
-a.inline-link,
-a.inline-link:visited {
-    color: var(--ivory);
-    font-weight: normal;
-    text-decoration: underline;
-    text-decoration-color: var(--lime);
-    text-decoration-thickness: 1px;
-    text-underline-offset: 4px;
-    background-color: transparent;
-    transition: color 0.2s ease;
-}
+    .category-filter {
+        font-size: 13px;
+        padding: 8px 12px;
+    }
 
-a.inline-link:hover {
-    color: var(--lemon);
-    text-decoration-color: var(--lemon);
-}
+    /* Individual article typography */
 
-a.inline-link:focus-visible {
-    color: var(--lemon);
-    outline: 2px solid var(--lemon);
-    outline-offset: 3px;
+    .full-article .article-title {
+        font-size: 26px;
+    }
+
+    .article-content {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .article-content p {
+        font-size: 16px;
+    }
+
+    .article-content h2 {
+        font-size: 23px;
+        margin-top: 40px;
+    }
+
+    .article-content h3 {
+        font-size: 19px;
+    }
 }

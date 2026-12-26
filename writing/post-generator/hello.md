@@ -1,9 +1,7 @@
 ---
 title: "My First Markdown Article"
 date: 2026-12-23
-category: "PERSONAL EXPERIMENT"
-tags: writing
-layout: article.njk
+category: "EXPERIMENT"
 permalink: "/writing/hello/index.html"
 description: "My first experiment with generating webpages from Markdown."
 

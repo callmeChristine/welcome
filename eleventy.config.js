@@ -5,6 +5,7 @@ export default function (eleventyConfig) {
     eleventyConfig.ignores.add("_site/**");
     eleventyConfig.ignores.add("_includes/**");
     eleventyConfig.ignores.add("README.md");
+    eleventyConfig.ignores.add("_post-template.md");
 
     // 2. Copy existing website assets
     eleventyConfig.addPassthroughCopy("style.css");

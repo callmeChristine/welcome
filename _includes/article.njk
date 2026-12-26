@@ -26,7 +26,12 @@
         <article class="full-article">
 
 <p class="writing-category">
-    {{ category }} · {{ date | fullDate }}
+    {% if categories %}
+        {{ categories | join(' · ') }}
+    {% elif category %}
+        {{ category }}
+    {% endif %}
+    · {{ date | fullDate }}
 </p>
 
 <h1 class="article-title">{{ title }}</h1>

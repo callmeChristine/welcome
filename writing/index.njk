@@ -31,16 +31,33 @@
         and things I'm learning along the way. (still developing)
     </p>
 
+<!-- Category filtering -->
+<div class="category-filters" aria-label="Filter articles by category">
+    <button type="button" class="category-filter active"
+            data-filter="all" aria-pressed="true">
+        All
+    </button>
+</div>
+
 <div class="writing-list">
 
     {% for post in collections.writing | reverse %}
 
-    <article class="writing-item">
+  {% if post.data.categories %}
+    {% set articleCategories = post.data.categories %}
+{% elif post.data.category %}
+    {% set articleCategories = [post.data.category] %}
+{% else %}
+    {% set articleCategories = ["Uncategorised"] %}
+{% endif %}
 
-        <p class="writing-category">
-            {{ post.data.category }}
-            · {{ post.date | date }}
-        </p>
+<article class="writing-item"
+         data-categories="{{ articleCategories | join('||') }}">
+
+    <p class="writing-category">
+        {{ articleCategories | join(' · ') }}
+        · {{ post.date | date }}
+    </p>
 
         <h2>
     <a href="{{ post.url | url }}" class="article-link">
@@ -64,5 +81,74 @@
 
 </section>
     </main>
+    <script>
+document.addEventListener("DOMContentLoaded", () => {
+
+    const articles = document.querySelectorAll(".writing-item");
+    const filterContainer = document.querySelector(".category-filters");
+
+    // Collect all unique categories
+    const categories = new Set();
+
+    articles.forEach(article => {
+        const articleCategories = article.dataset.categories.split("||");
+
+        articleCategories.forEach(category => {
+            const cleanedCategory = category.trim();
+
+        if (cleanedCategory) {
+         categories.add(cleanedCategory);
+}
+        });
+    });
+
+    // Generate category buttons automatically
+    [...categories].sort().forEach(category => {
+
+        const button = document.createElement("button");
+
+        button.type = "button";
+        button.className = "category-filter";
+        button.textContent = category;
+        button.dataset.filter = category;
+        button.setAttribute("aria-pressed", "false");
+
+        filterContainer.appendChild(button);
+    });
+
+    // Filter articles when a button is clicked
+    filterContainer.addEventListener("click", event => {
+
+        const button = event.target.closest(".category-filter");
+
+        if (!button) return;
+
+        const selectedCategory = button.dataset.filter;
+
+        // Update active button
+        filterContainer.querySelectorAll("button").forEach(btn => {
+            const isActive = btn === button;
+
+            btn.classList.toggle("active", isActive);
+            btn.setAttribute("aria-pressed", String(isActive));
+        });
+
+        // Show or hide articles
+        articles.forEach(article => {
+
+            const articleCategories = article.dataset.categories
+                .split("||")
+                .map(category => category.trim());
+
+            const shouldShow =
+                selectedCategory === "all" ||
+                articleCategories.includes(selectedCategory);
+
+            article.hidden = !shouldShow;
+        });
+    });
+
+});
+</script>
 </body>
 </html>
