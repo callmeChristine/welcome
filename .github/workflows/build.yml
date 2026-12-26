@@ -25,7 +25,7 @@ jobs:
 
       - name: Build Eleventy website
         run: npx @11ty/eleventy
-              - name: Save generated website
+      - name: Save generated website
         uses: actions/upload-artifact@v4
         with:
           name: eleventy-site
