@@ -3,7 +3,7 @@ export default function (eleventyConfig) {
     // 1. Ignore folders Eleventy shouldn't process
     eleventyConfig.ignores.add("node_modules/**");
     eleventyConfig.ignores.add("_site/**");
-    eleventyConfig.ignores.add("eleventy-test/_includes/**");
+    eleventyConfig.ignores.add("_includes/**");
     eleventyConfig.ignores.add("README.md");
 
     // 2. Copy existing website assets
@@ -56,7 +56,7 @@ return {
     pathPrefix: "/welcome/",
     dir: {
         input: ".",
-        includes: "eleventy-test/_includes",
+        includes: "_includes",
         output: "_site"
     }
 };
