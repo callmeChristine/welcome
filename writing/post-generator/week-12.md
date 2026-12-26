@@ -2,7 +2,6 @@
 title: "Week 12: Saying Goodbye to My (Virtual) Company"
 date: 2026-12-20
 category: "REFLECTION"
-tags: writing
 layout: article.njk
 permalink: "/writing/week-12/index.html"
 description: 
