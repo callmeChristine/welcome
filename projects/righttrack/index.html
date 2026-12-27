@@ -1,0 +1,1168 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="images/image_1.png">
+  <title>RighTrack — BOSS Competition Case Study</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="15d42bf7ce5042e7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#013626',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E4D3B',
+        'light-on-primary-container': '#BBEED5',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDE3',
+        'light-on-secondary-container': '#6E3900',
+        'light-tertiary': '#4C2120',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDAD7',
+        'light-on-tertiary-container': '#4F2322',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9FAF6',
+        'light-on-background': '#1A1C1A',
+        'light-surface': '#F9FAF6',
+        'light-surface-dim': '#D9DAD7',
+        'light-surface-bright': '#F9FAF6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F1',
+        'light-surface-container': '#EDEEEB',
+        'light-surface-container-high': '#E7E8E5',
+        'light-surface-container-highest': '#E2E3E0',
+        'light-on-surface': '#1A1C1A',
+        'light-surface-variant': '#DCE5DE',
+        'light-on-surface-variant': '#414944',
+        'light-outline': '#717974',
+        'light-outline-variant': '#C0C9C2',
+        'light-inverse-surface': '#2E312F',
+        'light-inverse-on-surface': '#F0F1EE',
+        'dark-primary': '#A0D1B9',
+        'dark-on-primary': '#033827',
+        'dark-primary-container': '#1E4D3B',
+        'dark-on-primary-container': '#BBEED5',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#6E3900',
+        'dark-on-secondary-container': '#FFDCC3',
+        'dark-tertiary': '#FAB5B1',
+        'dark-on-tertiary': '#4F2322',
+        'dark-tertiary-container': '#673735',
+        'dark-on-tertiary-container': '#FFDAD7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111412',
+        'dark-on-background': '#E2E3E0',
+        'dark-surface': '#111412',
+        'dark-surface-dim': '#111412',
+        'dark-surface-bright': '#373A38',
+        'dark-surface-container-lowest': '#0C0F0D',
+        'dark-surface-container-low': '#1A1C1A',
+        'dark-surface-container': '#1E201E',
+        'dark-surface-container-high': '#282B29',
+        'dark-surface-container-highest': '#333533',
+        'dark-on-surface': '#E2E3E0',
+        'dark-surface-variant': '#414944',
+        'dark-on-surface-variant': '#C0C9C2',
+        'dark-outline': '#8A938D',
+        'dark-outline-variant': '#414944',
+        'dark-inverse-surface': '#E2E3E0',
+        'dark-inverse-on-surface': '#2E312F',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '4px',
+        'lg': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'panel-reveal': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'panel-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'panel-reveal': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @media (max-width: 639px) {
+      .round-panel article > header {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+    @media (max-width: 767px) {
+      .metrics-summary {
+        overflow-x: visible;
+      }
+      .metrics-summary table,
+      .metrics-summary tbody {
+        display: block;
+        width: 100%;
+      }
+      .metrics-summary thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+      }
+      .metrics-summary tbody tr {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center;
+        column-gap: 1rem;
+        padding: 0.75rem 1rem;
+      }
+      .metrics-summary td {
+        display: block;
+        min-width: 0;
+        padding: 0;
+      }
+      .metrics-summary td:first-child {
+        grid-column: 1;
+        font-weight: 600;
+      }
+      .metrics-summary td:nth-child(2) {
+        grid-column: 1;
+      }
+      .metrics-summary td:last-child {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+        max-width: 9rem;
+        text-align: right;
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Architectural Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin h-14 md:h-16 flex items-center justify-between gap-gutter-sm md:gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <img src="images/image_1.png" alt="RighTrack logo" class="w-7 h-7 md:w-8 md:h-8 rounded-full object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="675d22e0a03428f4===../../uploads/image-1135fb.png">
+          <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">RighTrack</span>
+          <span class="hidden md:inline font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">/ BOSS 6-Round Debrief</span>
+        </div>
+
+        <a href="../" class="hidden sm:inline-flex font-label text-label-lg text-light-primary hover:underline">
+          &larr; Back to Projects
+        </a>
+
+        <nav aria-label="Case study sections" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#overview" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Overview</a>
+          <a href="#rounds" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Key Rounds</a>
+          <a href="#metrics" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Metrics</a>
+          <a href="#lessons" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Mistakes &amp; Lessons</a>
+        </nav>
+
+        <!-- COMPONENT: button-primary -->
+        <a href="#rounds" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-sm md:px-gutter-md py-gutter-xs md:py-gutter-sm rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+          <span class="font-label text-label-sm md:text-label-lg" data-design-text-token="label-lg"><span class="md:hidden">Round 6</span><span class="hidden md:inline">Inspect Round 6 Finish</span></span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Hero & Final Scorecard Strip -->
+      <section id="overview" class="max-w-6xl mx-auto px-gutter-md md:px-page-margin pt-section pb-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end">
+          <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span class="px-gutter-sm py-gutter-xs rounded-sm bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm" data-design-text-token="mono-sm">CASE STUDY · 6-ROUND SIMULATION</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Digital Marketing Agency</span>
+            </div>
+            <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+              From #10 to #3: How RighTrack learned to bet boldly.
+            </h1>
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              RighTrack builds digital and physical brand experiences that connect clients with the right markets. Across six rounds, we opened at #3, dropped to #10 in Round 4, and rallied to #3 regionally (#25 globally).
+            </p>
+          </div>
+
+          <div class="lg:col-span-4 flex flex-col gap-gutter-sm p-gutter-md md:p-gutter-lg rounded border border-light-outline-variant bg-light-surface-container-low">
+            <span class="font-label text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">Core Takeaway</span>
+            <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+              Playing safe in a promotion-driven market is risky. Decisive 20–25% pricing and a willingness to challenge our own assumptions took us from #10 back to #3.
+            </p>
+          </div>
+        </div>
+
+        <!-- 4-Column Architectural Scorecard Strip -->
+        <div class="mt-gutter-xl grid grid-cols-2 lg:grid-cols-4 border border-light-outline-variant rounded bg-light-surface-container-lowest">
+          <div class="p-gutter-md lg:p-gutter-lg border-r border-b lg:border-b-0 flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Final Ranking</span>
+            <span class="font-mono text-mono-lg text-light-primary tabular-nums" data-design-text-token="mono-lg">#3 Region</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">#25 Global · Up from #10</span>
+          </div>
+
+          <div class="p-gutter-md lg:p-gutter-lg border-b lg:border-r flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Cumulative Profit</span>
+            <span class="font-mono text-mono-lg text-light-on-surface tabular-nums" data-design-text-token="mono-lg">61,906 EUR</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">548.4k rev · 469.4k cost</span>
+          </div>
+
+          <div class="p-gutter-md lg:p-gutter-lg border-r flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Lost Sales Value</span>
+            <span class="font-mono text-mono-lg text-light-on-surface tabular-nums" data-design-text-token="mono-lg">253,675 EUR</span>
+            <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">Demand exceeded capacity</span>
+          </div>
+
+          <div class="p-gutter-md lg:p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Team &amp; Scope</span>
+            <span class="font-mono text-mono-lg text-light-on-surface tabular-nums" data-design-text-token="mono-lg">6 Rounds</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">8 staff · 9/12 services · 0 debt</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Divider -->
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin">
+        <hr class="border-light-outline-variant">
+      </div>
+
+      <!-- Interactive Round-by-Round Strategic Decisions & Trade-Offs -->
+      <section id="rounds" class="max-w-6xl mx-auto px-gutter-md md:px-page-margin py-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-light-secondary uppercase" data-design-text-token="mono-sm">Strategic Timeline</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              6-round turning points
+            </h2>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-md" data-design-text-token="body-md">
+            First ranking in March through the Round 6 finish in July.
+          </p>
+        </div>
+
+        <!-- COMPONENT: tabs-horizontal -->
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full">
+          <div role="tablist" aria-label="Simulation rounds" class="grid grid-cols-3 gap-gutter-xs border-b border-light-outline-variant md:flex md:flex-wrap md:items-center">
+            <button role="tab" id="tab-r1" aria-selected="false" aria-controls="panel-r1" tabindex="-1" class="round-tab min-w-0 px-gutter-xs py-gutter-xs md:px-gutter-md md:py-gutter-sm border-b-2 border-transparent text-center text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm md:text-label-lg leading-tight transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-design-text-token="label-lg">Feb · Setup</span>
+            </button>
+            <button role="tab" id="tab-r2" aria-selected="false" aria-controls="panel-r2" tabindex="-1" class="round-tab min-w-0 px-gutter-xs py-gutter-xs md:px-gutter-md md:py-gutter-sm border-b-2 border-transparent text-center text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm md:text-label-lg leading-tight transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-design-text-token="label-lg">Mar · #3 Start</span>
+            </button>
+            <button role="tab" id="tab-r3" aria-selected="false" aria-controls="panel-r3" tabindex="-1" class="round-tab min-w-0 px-gutter-xs py-gutter-xs md:px-gutter-md md:py-gutter-sm border-b-2 border-transparent text-center text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm md:text-label-lg leading-tight transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-design-text-token="label-lg">Apr · #6 Slip</span>
+            </button>
+            <button role="tab" id="tab-r4" aria-selected="false" aria-controls="panel-r4" tabindex="-1" class="round-tab min-w-0 px-gutter-xs py-gutter-xs md:px-gutter-md md:py-gutter-sm border-b-2 border-transparent text-center text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm md:text-label-lg leading-tight transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-design-text-token="label-lg">May · #10 Trough</span>
+            </button>
+            <button role="tab" id="tab-r5" aria-selected="false" aria-controls="panel-r5" tabindex="-1" class="round-tab min-w-0 px-gutter-xs py-gutter-xs md:px-gutter-md md:py-gutter-sm border-b-2 border-transparent text-center text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm md:text-label-lg leading-tight transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-design-text-token="label-lg">Jun · #4 Rebound</span>
+            </button>
+            <button role="tab" id="tab-r6" aria-selected="true" aria-controls="panel-r6" tabindex="0" class="round-tab min-w-0 px-gutter-xs py-gutter-xs md:px-gutter-md md:py-gutter-sm border-b-2 border-light-primary text-center text-light-primary font-label text-label-sm md:text-label-lg leading-tight transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-design-text-token="label-lg">Jul · #3 Finish</span>
+            </button>
+          </div>
+
+          <!-- Feb Panel -->
+          <div role="tabpanel" id="panel-r1" aria-labelledby="tab-r1" tabindex="0" hidden class="round-panel pt-gutter-lg">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
+              <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="lg:col-span-7 flex flex-col gap-gutter-md p-gutter-lg rounded border border-light-outline-variant bg-light-surface-container-lowest">
+                <header class="flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-sm">
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Jan–Feb: Setup from 40,000 EUR</h3>
+                  <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">JAN–FEB · SETUP</span>
+                </header>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">Move</span>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Started Jan with 40,000 EUR (0 P/L); spent -4,728 EUR in Feb (35,272 EUR balance) on initial setup.
+                    </p>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Trade-off</span>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      0% discounts—and +10% above average on 1/3 services for top-tier resources and staff—while rivals promoted heavily.
+                    </p>
+                  </div>
+                </div>
+              </article>
+              <article data-component-id="card-filled" data-component-type="card" data-component-variant="filled" class="lg:col-span-5 flex flex-col justify-between gap-gutter-md p-gutter-lg rounded bg-light-surface-container-low border border-light-outline-variant">
+                <div class="grid grid-cols-2 gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Feb P/L</span>
+                    <span class="font-mono text-mono-lg text-light-error tabular-nums" data-design-text-token="mono-lg">-4,728 EUR</span>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Feb Balance</span>
+                    <span class="font-mono text-mono-lg text-light-on-surface tabular-nums" data-design-text-token="mono-lg">35,272 EUR</span>
+                  </div>
+                </div>
+                <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Start: 40,000 EUR · Rank from Mar</span>
+                  <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">160H / mo</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- March Panel -->
+          <div role="tabpanel" id="panel-r2" aria-labelledby="tab-r2" tabindex="0" hidden class="round-panel pt-gutter-lg">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
+              <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="lg:col-span-7 flex flex-col gap-gutter-md p-gutter-lg rounded border border-light-outline-variant bg-light-surface-container-lowest">
+                <header class="flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-sm">
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">March: Opened at #3 (+5,598 EUR)</h3>
+                  <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">MAR · RANK #3</span>
+                </header>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">Result</span>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      First ranking landed at #3 regionally with +5,598 EUR profit, 40,870 EUR balance, and 0 lost sales.
+                    </p>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Blind spot</span>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Early #3 comfort kept us cautious on discounts while competitors escalated promotions.
+                    </p>
+                  </div>
+                </div>
+              </article>
+              <article data-component-id="card-filled" data-component-type="card" data-component-variant="filled" class="lg:col-span-5 flex flex-col justify-between gap-gutter-md p-gutter-lg rounded bg-light-surface-container-low border border-light-outline-variant">
+                <div class="grid grid-cols-2 gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Profit / Loss</span>
+                    <span class="font-mono text-mono-lg text-light-primary tabular-nums" data-design-text-token="mono-lg">+5,598 EUR</span>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Balance</span>
+                    <span class="font-mono text-mono-lg text-light-on-surface tabular-nums" data-design-text-token="mono-lg">40,870 EUR</span>
+                  </div>
+                </div>
+                <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                  <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">Rank: #3 · Lost sales: 0</span>
+                  <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">March</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- April Panel -->
+          <div role="tabpanel" id="panel-r3" aria-labelledby="tab-r3" tabindex="0" hidden class="round-panel pt-gutter-lg">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
+              <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="lg:col-span-7 flex flex-col gap-gutter-md p-gutter-lg rounded border border-light-outline-variant bg-light-surface-container-lowest">
+                <header class="flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-sm">
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">April: Slipped to #6</h3>
+                  <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">APR · RANK #6</span>
+                </header>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">Result</span>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Profit held at +5,688 EUR (46,559 EUR balance), but rank dropped #3 → #6 as rivals discounted aggressively.
+                    </p>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Signal</span>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Lost sales hit 44,705 EUR while differentiation eroded without bolder pricing or investment.
+                    </p>
+                  </div>
+                </div>
+              </article>
+              <article data-component-id="card-filled" data-component-type="card" data-component-variant="filled" class="lg:col-span-5 flex flex-col justify-between gap-gutter-md p-gutter-lg rounded bg-light-surface-container-low border border-light-outline-variant">
+                <div class="grid grid-cols-2 gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Profit / Loss</span>
+                    <span class="font-mono text-mono-lg text-light-on-surface tabular-nums" data-design-text-token="mono-lg">+5,688 EUR</span>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Balance</span>
+                    <span class="font-mono text-mono-lg text-light-on-surface tabular-nums" data-design-text-token="mono-lg">46,559 EUR</span>
+                  </div>
+                </div>
+                <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                  <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">Rank: #6 · Lost: 44,705</span>
+                  <span class="font-label text-label-sm text-light-error" data-design-text-token="label-sm">-3 spots</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- May Panel -->
+          <div role="tabpanel" id="panel-r4" aria-labelledby="tab-r4" tabindex="0" hidden class="round-panel pt-gutter-lg">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
+              <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="lg:col-span-7 flex flex-col gap-gutter-md p-gutter-lg rounded border border-light-outline-variant bg-light-surface-container-lowest">
+                <header class="flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-sm">
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">May: Bottom at #10 (-6,261 EUR)</h3>
+                  <span class="font-mono text-mono-sm text-light-error" data-design-text-token="mono-sm">MAY · RANK #10</span>
+                </header>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">Result</span>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Hit last place (#10) with a -6,261 EUR loss, pulling balance down to 40,297 EUR.
+                    </p>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Wake-up call</span>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Forced an immediate pivot from cautious pricing to across-the-board discounts.
+                    </p>
+                  </div>
+                </div>
+              </article>
+              <article data-component-id="card-filled" data-component-type="card" data-component-variant="filled" class="lg:col-span-5 flex flex-col justify-between gap-gutter-md p-gutter-lg rounded bg-light-surface-container-low border border-light-outline-variant">
+                <div class="grid grid-cols-2 gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Profit / Loss</span>
+                    <span class="font-mono text-mono-lg text-light-error tabular-nums" data-design-text-token="mono-lg">-6,261 EUR</span>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Balance</span>
+                    <span class="font-mono text-mono-lg text-light-on-surface tabular-nums" data-design-text-token="mono-lg">40,297 EUR</span>
+                  </div>
+                </div>
+                <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                  <span class="font-mono text-mono-sm text-light-error tabular-nums" data-design-text-token="mono-sm">Rank: #10 (Bottom)</span>
+                  <span class="font-label text-label-sm text-light-error" data-design-text-token="label-sm">Pivot point</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- June Panel -->
+          <div role="tabpanel" id="panel-r5" aria-labelledby="tab-r5" tabindex="0" hidden class="round-panel pt-gutter-lg">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
+              <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="lg:col-span-7 flex flex-col gap-gutter-md p-gutter-lg rounded border border-light-outline-variant bg-light-surface-container-lowest">
+                <header class="flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-sm">
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">June: Surged 6 spots to #4 (+8,936 EUR)</h3>
+                  <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">JUN · RANK #4</span>
+                </header>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">Move</span>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Cut prices 20–25% across all 9 services regardless of tier—swinging profit to +8,936 EUR (49,233 EUR balance).
+                    </p>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Signal</span>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Jumped #10 → #4 in one round while lost sales rose to 51,905 EUR.
+                    </p>
+                  </div>
+                </div>
+              </article>
+              <article data-component-id="card-filled" data-component-type="card" data-component-variant="filled" class="lg:col-span-5 flex flex-col justify-between gap-gutter-md p-gutter-lg rounded bg-light-surface-container-low border border-light-outline-variant">
+                <div class="grid grid-cols-2 gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Profit / Loss</span>
+                    <span class="font-mono text-mono-lg text-light-primary tabular-nums" data-design-text-token="mono-lg">+8,936 EUR</span>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Balance</span>
+                    <span class="font-mono text-mono-lg text-light-on-surface tabular-nums" data-design-text-token="mono-lg">49,233 EUR</span>
+                  </div>
+                </div>
+                <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                  <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">Rank: #4 · +6 spots</span>
+                  <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Rebound</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- July Panel (Active Default - Final Result) -->
+          <div role="tabpanel" id="panel-r6" aria-labelledby="tab-r6" tabindex="0" class="round-panel pt-gutter-lg">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
+              <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="lg:col-span-7 flex flex-col gap-gutter-md p-gutter-lg rounded border border-light-outline-variant bg-light-surface-container-lowest">
+                <header class="flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-sm">
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">July: Finished #3 Region &amp; #25 Global</h3>
+                  <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">JUL · FINAL #3</span>
+                </header>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">Result</span>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Round 6 landed in July with +52,672 EUR profit (61,906 EUR total) and 101,906 EUR balance.
+                    </p>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Paradox</span>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Lost sales surged to 253,675 EUR—an exciting sign that demand far outpaced our 8-person team.
+                    </p>
+                  </div>
+                </div>
+              </article>
+              <article data-component-id="card-filled" data-component-type="card" data-component-variant="filled" class="lg:col-span-5 flex flex-col justify-between gap-gutter-md p-gutter-lg rounded bg-light-surface-container-low border border-light-outline-variant">
+                <div class="grid grid-cols-2 gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">July Profit</span>
+                    <span class="font-mono text-mono-lg text-light-primary tabular-nums" data-design-text-token="mono-lg">+52,672 EUR</span>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Balance</span>
+                    <span class="font-mono text-mono-lg text-light-on-surface tabular-nums" data-design-text-token="mono-lg">101,906 EUR</span>
+                  </div>
+                </div>
+                <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                  <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">#3 Region · #25 Global</span>
+                  <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">61,906 EUR total</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Divider -->
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin">
+        <hr class="border-light-outline-variant">
+      </div>
+
+      <!-- Business Metrics & Results -->
+      <section id="metrics" class="max-w-6xl mx-auto px-gutter-md md:px-page-margin py-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-light-secondary uppercase" data-design-text-token="mono-sm">Business Metrics &amp; Results</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Pricing pivot, ranking arc &amp; totals
+            </h2>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-md" data-design-text-token="body-md">
+            Shifting from 0% discounts to 20–25% off flipped our trajectory from #10 to #3.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xl">
+          <!-- Top Row: Intuitive Before vs. After Pricing Pivot Comparison -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch">
+            <article class="h-full p-gutter-lg rounded border border-light-outline-variant bg-light-surface-container-low flex flex-col justify-between gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-error uppercase" data-design-text-token="mono-sm">Rounds 1–4 · Before Pivot</span>
+                <span class="font-mono text-mono-sm text-light-error tabular-nums" data-design-text-token="mono-sm">#3 → #10</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">0% discount &amp; +10% on 1/3 services</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Priced conservatively for quality resources and skilled staff while rivals ran steep promotions—dropping us to #10 (-6,261 EUR).
+                </p>
+              </div>
+              <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+                <span>3 services · 44.7k lost sales</span>
+                <span class="text-light-error">Too cautious</span>
+              </div>
+            </article>
+
+            <article class="h-full p-gutter-lg rounded border border-light-primary bg-light-surface-container-lowest flex flex-col justify-between gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-primary uppercase" data-design-text-token="mono-sm">Rounds 5–6 · After Pivot</span>
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">#10 → #3</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">20–25% off all 9 services</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Discounted every service regardless of tier—sparking a 253,675 EUR demand surge and +52,672 EUR July profit.
+                </p>
+              </div>
+              <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+                <span>9 services · 253.7k lost sales</span>
+                <span class="text-light-primary">61,906 EUR total</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- Middle Row: Side-by-Side Trajectory Charts -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- Regional Rank Chart (Mar-Jul) -->
+            <div class="h-full p-gutter-lg rounded border border-light-outline-variant bg-light-surface-container-lowest flex flex-col justify-between gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Regional Rank (Mar–Jul)</h3>
+                <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">#1 = Top</span>
+              </div>
+
+              <svg viewBox="0 0 420 210" class="w-full h-auto" role="img" aria-label="Line chart showing RighTrack regional ranking from 3rd in March, 6th in April, 10th in May, 4th in June, and 3rd in July">
+                <!-- Horizontal rank grid lines (#1, #3, #6, #10) -->
+                <line x1="40" y1="24" x2="400" y2="24" stroke="#E2E3E0" stroke-width="1"></line>
+                <line x1="40" y1="60" x2="400" y2="60" stroke="#E2E3E0" stroke-width="1" stroke-dasharray="4 4"></line>
+                <line x1="40" y1="114" x2="400" y2="114" stroke="#E2E3E0" stroke-width="1"></line>
+                <line x1="40" y1="176" x2="400" y2="176" stroke="#C0C9C2" stroke-width="1"></line>
+
+                <!-- Y-axis rank labels -->
+                <text x="0" y="28" font-family="JetBrains Mono, monospace" font-size="10" fill="#414944">#1</text>
+                <text x="0" y="64" font-family="JetBrains Mono, monospace" font-size="10" fill="#013626" font-weight="600">#3</text>
+                <text x="0" y="118" font-family="JetBrains Mono, monospace" font-size="10" fill="#414944">#6</text>
+                <text x="0" y="180" font-family="JetBrains Mono, monospace" font-size="10" fill="#BA1A1A" font-weight="600">#10</text>
+
+                <!-- Rank trajectory polyline: Mar (#3: 60), Apr (#6: 114), May (#10: 176), Jun (#4: 78), Jul (#3: 60) -->
+                <polyline fill="none" stroke="#013626" stroke-width="2.5" points="64,60 142,114 220,176 298,78 376,60"></polyline>
+
+                <!-- Data points -->
+                <circle cx="64" cy="60" r="5" fill="#013626"></circle>
+                <circle cx="142" cy="114" r="4.5" fill="#904D00"></circle>
+                <circle cx="220" cy="176" r="5.5" fill="#BA1A1A"></circle>
+                <circle cx="298" cy="78" r="4.5" fill="#013626"></circle>
+                <circle cx="376" cy="60" r="5.5" fill="#013626"></circle>
+
+                <!-- Point labels -->
+                <text x="54" y="48" font-family="JetBrains Mono, monospace" font-size="10" fill="#013626" font-weight="600">#3</text>
+                <text x="132" y="102" font-family="JetBrains Mono, monospace" font-size="10" fill="#904D00" font-weight="600">#6</text>
+                <text x="210" y="164" font-family="JetBrains Mono, monospace" font-size="10" fill="#BA1A1A" font-weight="600">#10</text>
+                <text x="288" y="66" font-family="JetBrains Mono, monospace" font-size="10" fill="#013626" font-weight="600">#4</text>
+                <text x="366" y="48" font-family="JetBrains Mono, monospace" font-size="10" fill="#013626" font-weight="600">#3</text>
+
+                <!-- X-axis labels -->
+                <text x="52" y="198" font-family="JetBrains Mono, monospace" font-size="10" fill="#414944">Mar</text>
+                <text x="130" y="198" font-family="JetBrains Mono, monospace" font-size="10" fill="#414944">Apr</text>
+                <text x="208" y="198" font-family="JetBrains Mono, monospace" font-size="10" fill="#BA1A1A" font-weight="600">May</text>
+                <text x="286" y="198" font-family="JetBrains Mono, monospace" font-size="10" fill="#414944">Jun</text>
+                <text x="364" y="198" font-family="JetBrains Mono, monospace" font-size="10" fill="#013626" font-weight="600">Jul</text>
+              </svg>
+
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                May trough (#10, -6,261 EUR) → June rebound (#4, +8,936 EUR) → July finish (#3, +52,672 EUR).
+              </p>
+            </div>
+
+            <!-- Lost Sales Value Chart (Mar-Jul) -->
+            <div class="h-full p-gutter-lg rounded border border-light-outline-variant bg-light-surface-container-lowest flex flex-col justify-between gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Lost Sales Value (Mar–Jul)</h3>
+                <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">EUR · Demand Signal</span>
+              </div>
+
+              <svg viewBox="0 0 420 210" class="w-full h-auto" role="img" aria-label="Line chart showing RighTrack lost sales value growing from 0 in March to 44,705 in April and May, 51,905 in June, and surging to 253,675 EUR in July">
+                <!-- Horizontal grid lines -->
+                <line x1="48" y1="24" x2="400" y2="24" stroke="#E2E3E0" stroke-width="1" stroke-dasharray="4 4"></line>
+                <line x1="48" y1="84" x2="400" y2="84" stroke="#E2E3E0" stroke-width="1"></line>
+                <line x1="48" y1="144" x2="400" y2="144" stroke="#E2E3E0" stroke-width="1"></line>
+                <line x1="48" y1="176" x2="400" y2="176" stroke="#C0C9C2" stroke-width="1"></line>
+
+                <!-- Y-axis labels -->
+                <text x="0" y="28" font-family="JetBrains Mono, monospace" font-size="10" fill="#414944">250k</text>
+                <text x="0" y="88" font-family="JetBrains Mono, monospace" font-size="10" fill="#414944">150k</text>
+                <text x="0" y="148" font-family="JetBrains Mono, monospace" font-size="10" fill="#414944">50k</text>
+                <text x="0" y="180" font-family="JetBrains Mono, monospace" font-size="10" fill="#414944">0</text>
+
+                <!-- Lost sales polyline -->
+                <polyline fill="none" stroke="#904D00" stroke-width="2.5" points="64,176 142,149 220,149 298,145 376,22"></polyline>
+
+                <!-- Data points -->
+                <circle cx="64" cy="176" r="4.5" fill="#414944"></circle>
+                <circle cx="142" cy="149" r="4.5" fill="#904D00"></circle>
+                <circle cx="220" cy="149" r="4.5" fill="#904D00"></circle>
+                <circle cx="298" cy="145" r="4.5" fill="#904D00"></circle>
+                <circle cx="376" cy="22" r="5.5" fill="#013626"></circle>
+
+                <!-- Point labels -->
+                <text x="60" y="166" font-family="JetBrains Mono, monospace" font-size="10" fill="#414944">0</text>
+                <text x="122" y="139" font-family="JetBrains Mono, monospace" font-size="10" fill="#904D00">44.7k</text>
+                <text x="200" y="139" font-family="JetBrains Mono, monospace" font-size="10" fill="#904D00">44.7k</text>
+                <text x="278" y="135" font-family="JetBrains Mono, monospace" font-size="10" fill="#904D00">51.9k</text>
+                <text x="344" y="14" font-family="JetBrains Mono, monospace" font-size="10" fill="#013626" font-weight="600">253.7k</text>
+
+                <!-- X-axis labels -->
+                <text x="52" y="198" font-family="JetBrains Mono, monospace" font-size="10" fill="#414944">Mar</text>
+                <text x="130" y="198" font-family="JetBrains Mono, monospace" font-size="10" fill="#414944">Apr</text>
+                <text x="208" y="198" font-family="JetBrains Mono, monospace" font-size="10" fill="#414944">May</text>
+                <text x="286" y="198" font-family="JetBrains Mono, monospace" font-size="10" fill="#414944">Jun</text>
+                <text x="364" y="198" font-family="JetBrains Mono, monospace" font-size="10" fill="#013626" font-weight="600">Jul</text>
+              </svg>
+
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                253,675 EUR in lost sales was an exciting sign: our pivot attracted far more demand than 8 staff could serve.
+              </p>
+            </div>
+          </div>
+
+          <!-- Bottom Row: Clean 6-Row Financial & Operating Summary -->
+          <div class="metrics-summary w-full overflow-x-auto">
+            <!-- COMPONENT: table-standard -->
+            <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                  <tr>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-sm text-light-on-surface-variant uppercase">
+                      <span data-design-text-token="label-sm">Metric</span>
+                    </th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-sm text-light-on-surface-variant uppercase">
+                      <span data-design-text-token="label-sm">Context</span>
+                    </th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-sm text-light-on-surface-variant uppercase text-right">
+                      <span data-design-text-token="label-sm">Final Result</span>
+                    </th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant">
+                  <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Final Rank</span></td>
+                    <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface-variant"><span data-design-text-token="body-md">R6 (July) · Up from #10 in May</span></td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-light-primary text-right tabular-nums"><span data-design-text-token="mono-md">#3 Region · #25 Global</span></td>
+                  </tr>
+                  <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Cumulative Profit (Rev / Cost)</span></td>
+                    <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface-variant"><span data-design-text-token="body-md">548,437 rev · 469,432 cost · July +52,672 EUR</span></td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-light-primary text-right tabular-nums"><span data-design-text-token="mono-md">61,906 EUR</span></td>
+                  </tr>
+                  <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Balance &amp; Debt</span></td>
+                    <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface-variant"><span data-design-text-token="body-md">Started at 40,000 EUR · 0 deposits · 0 debt</span></td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface text-right tabular-nums"><span data-design-text-token="mono-md">101,906 EUR</span></td>
+                  </tr>
+                  <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Lost Sales (R6)</span></td>
+                    <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface-variant"><span data-design-text-token="body-md">Demand exceeded 8-staff capacity</span></td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-light-secondary text-right tabular-nums"><span data-design-text-token="mono-md">253,675 EUR</span></td>
+                  </tr>
+                  <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Team &amp; Services</span></td>
+                    <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface-variant"><span data-design-text-token="body-md">+3 services/round from R3 (max 12) · Up to 16 staff with 1-round-ahead office capex</span></td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface-variant text-right tabular-nums"><span data-design-text-token="mono-md">8/16 Staff · 9/12 Services</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Divider -->
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin">
+        <hr class="border-light-outline-variant">
+      </div>
+
+      <!-- Key Lessons & Mistakes Post-Mortem (Interactive Explorer) -->
+      <section id="lessons" class="max-w-6xl mx-auto px-gutter-md md:px-page-margin py-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-light-secondary uppercase" data-design-text-token="mono-sm">Post-Mortem Explorer</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Mistakes &amp; lessons learned
+            </h2>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-md" data-design-text-token="body-md">
+            Filter or select any lesson to inspect the assumption, reality, and rule.
+          </p>
+        </div>
+
+        <!-- Interactive Category Filter Tabs -->
+        <div class="flex flex-wrap items-center gap-gutter-sm pb-gutter-lg border-b border-light-outline-variant mb-gutter-lg" role="group" aria-label="Filter post-mortem lessons">
+          <button type="button" data-pm-filter="all" aria-pressed="true" class="pm-filter px-gutter-md py-gutter-xs rounded border border-light-primary bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change">
+            All (6)
+          </button>
+          <button type="button" data-pm-filter="mistake" aria-pressed="false" class="pm-filter px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors duration-state-change">
+            Mistakes (2)
+          </button>
+          <button type="button" data-pm-filter="turnaround" aria-pressed="false" class="pm-filter px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors duration-state-change">
+            Turnaround (2)
+          </button>
+          <button type="button" data-pm-filter="growth" aria-pressed="false" class="pm-filter px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors duration-state-change">
+            Mindset &amp; Team (2)
+          </button>
+        </div>
+
+        <!-- Interactive Master-Detail Split -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+          <!-- Left 5 Cols: Selectable Lesson List -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-sm" role="tablist" aria-label="Post-mortem items">
+            <button type="button" role="tab" aria-selected="true" data-pm-id="pm-1" data-pm-cat="mistake" class="pm-item w-full text-left p-gutter-md rounded border border-light-primary bg-light-surface-container-low flex flex-col gap-gutter-xs transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-error">MISTAKE · ROUNDS 1–4</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">0% Disc. · +10%</span>
+              </div>
+              <span class="font-title text-title-md text-light-on-surface">Too cautious on discounts &amp; early investment</span>
+            </button>
+
+            <button type="button" role="tab" aria-selected="false" data-pm-id="pm-2" data-pm-cat="mistake" class="pm-item w-full text-left p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest hover:bg-light-surface-container-low flex flex-col gap-gutter-xs transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-error">MISTAKE · ROUND 4</span>
+                <span class="font-mono text-mono-sm text-light-error tabular-nums">Rank #10</span>
+              </div>
+              <span class="font-title text-title-md text-light-on-surface">Lost market differentiation mid-game</span>
+            </button>
+
+            <button type="button" role="tab" aria-selected="false" data-pm-id="pm-3" data-pm-cat="turnaround" class="pm-item w-full text-left p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest hover:bg-light-surface-container-low flex flex-col gap-gutter-xs transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-secondary">TURNAROUND · ROUNDS 5–6</span>
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums">-20–25% · #10 → #3</span>
+              </div>
+              <span class="font-title text-title-md text-light-on-surface">Tested the obvious 20–25% discount</span>
+            </button>
+
+            <button type="button" role="tab" aria-selected="false" data-pm-id="pm-4" data-pm-cat="turnaround" class="pm-item w-full text-left p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest hover:bg-light-surface-container-low flex flex-col gap-gutter-xs transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-secondary">LEADERSHIP · PIVOT</span>
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums">Flexibility</span>
+              </div>
+              <span class="font-title text-title-md text-light-on-surface">Stay flexible and open to challenge</span>
+            </button>
+
+            <button type="button" role="tab" aria-selected="false" data-pm-id="pm-5" data-pm-cat="growth" class="pm-item w-full text-left p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest hover:bg-light-surface-container-low flex flex-col gap-gutter-xs transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-secondary">DECISION-MAKING · GROWTH</span>
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums">System 1 → 2</span>
+              </div>
+              <span class="font-title text-title-md text-light-on-surface">Outgrowing intuition with financial rigor</span>
+            </button>
+
+            <button type="button" role="tab" aria-selected="false" data-pm-id="pm-6" data-pm-cat="growth" class="pm-item w-full text-left p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest hover:bg-light-surface-container-low flex flex-col gap-gutter-xs transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-secondary">TEAMWORK · CO-CEOS</span>
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums">High Standards</span>
+              </div>
+              <span class="font-title text-title-md text-light-on-surface">Elevated by co-CEOs’ spreadsheet precision</span>
+            </button>
+          </div>
+
+          <!-- Right 7 Cols: Live Detail & Rule Inspector -->
+          <article class="lg:col-span-7 p-gutter-xl rounded border border-light-outline-variant bg-light-surface-container-lowest flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-sm">
+                <span id="pm-detail-tag" class="font-mono text-mono-sm text-light-error uppercase">MISTAKE · ROUNDS 1–4</span>
+                <span id="pm-detail-badge" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">0% Disc. · +10% Price</span>
+              </div>
+
+              <h3 id="pm-detail-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                Too cautious on discounts &amp; early investment
+              </h3>
+
+              <p id="pm-detail-body" class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Despite the guideline favoring lower prices and higher quality, we gave 0% discounts—and charged +10% on 1/3 services for top resources and skilled staff—while rivals ran steep promotions.
+              </p>
+
+              <!-- Assumption vs Reality Comparison Box -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-sm">
+                <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-light-secondary uppercase">Assumed</span>
+                  <p id="pm-detail-assumed" class="font-body text-body-md text-light-on-surface-variant">
+                    Quality resources and skilled staff would justify +10% pricing without discounts.
+                  </p>
+                </div>
+                <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-light-primary uppercase">Reality</span>
+                  <p id="pm-detail-reality" class="font-body text-body-md text-light-on-surface">
+                    Hesitation cost us share until we pivoted to 20–25% discounts.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-light-primary mt-0.5" aria-hidden="true">check_circle</span>
+                <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+                  <strong class="font-semibold">Rule:</strong> <span id="pm-detail-rule">Commit to core value drivers early—hesitation costs more than a discount.</span>
+                </p>
+              </div>
+              <div class="flex items-center gap-gutter-xs shrink-0">
+                <button type="button" id="pm-prev" class="px-gutter-sm py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest hover:bg-light-surface-container-low font-label text-label-sm text-light-on-surface transition-colors duration-state-change">
+                  Prev
+                </button>
+                <button type="button" id="pm-next" class="px-gutter-sm py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest hover:bg-light-surface-container-low font-label text-label-sm text-light-on-surface transition-colors duration-state-change">
+                  Next
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin py-gutter-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-md">
+        <div class="flex items-start sm:items-center gap-gutter-sm">
+          <img src="images/image_1.png" alt="RighTrack logo"
+     class="w-8 h-8 rounded-full object-cover border border-light-outline-variant shrink-0">
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            RighTrack (#3 Region · #25 Global) ·
+            <a href="https://www.revas.online/en/boss/" target="_blank" rel="noopener noreferrer" class="text-light-primary hover:underline">
+              BOSS — Global Business Competition for Students (Revas)
+            </a>
+          </p>
+        </div>
+        <div class="flex items-center gap-gutter-lg">
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Made by
+            <a href="https://www.linkedin.com/in/christine-yuting/" target="_blank" rel="noopener noreferrer" class="font-label text-label-lg text-light-primary hover:underline">
+              Christine
+            </a>
+          </p>
+          <a href="#overview" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+            <span>Back to top</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_upward</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const tabs = Array.from(document.querySelectorAll('.round-tab'));
+      const panels = Array.from(document.querySelectorAll('.round-panel'));
+
+      function activateTab(selectedTab) {
+        const targetId = selectedTab.getAttribute('aria-controls');
+
+        tabs.forEach((tab) => {
+          const isSelected = tab === selectedTab;
+          tab.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+          tab.setAttribute('tabindex', isSelected ? '0' : '-1');
+          tab.classList.toggle('border-light-primary', isSelected);
+          tab.classList.toggle('text-light-primary', isSelected);
+          tab.classList.toggle('border-transparent', !isSelected);
+          tab.classList.toggle('text-light-on-surface-variant', !isSelected);
+        });
+
+        panels.forEach((panel) => {
+          if (panel.id === targetId) {
+            panel.removeAttribute('hidden');
+          } else {
+            panel.setAttribute('hidden', '');
+          }
+        });
+      }
+
+      tabs.forEach((tab, index) => {
+        tab.addEventListener('click', () => activateTab(tab));
+        tab.addEventListener('keydown', (e) => {
+          let nextIndex = null;
+          if (e.key === 'ArrowRight') nextIndex = (index + 1) % tabs.length;
+          if (e.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;
+          if (e.key === 'Home') nextIndex = 0;
+          if (e.key === 'End') nextIndex = tabs.length - 1;
+          if (nextIndex !== null) {
+            e.preventDefault();
+            tabs[nextIndex].focus();
+            activateTab(tabs[nextIndex]);
+          }
+        });
+      });
+
+      const pmData = {
+        'pm-1': {
+          tag: 'MISTAKE · ROUNDS 1–4',
+          tagClass: 'text-light-error',
+          badge: '0% Disc. · +10% Price',
+          title: 'Too cautious on discounts & early investment',
+          body: 'Despite the guideline favoring lower prices and higher quality, we gave 0% discounts—and charged +10% on 1/3 services for top resources and skilled staff—while rivals ran steep promotions.',
+          assumed: 'Quality resources and skilled staff would justify +10% pricing without discounts.',
+          reality: 'Hesitation cost us share until we pivoted to 20–25% discounts.',
+          rule: 'Commit to core value drivers early—hesitation costs more than a discount.'
+        },
+        'pm-2': {
+          tag: 'MISTAKE · ROUND 4',
+          tagClass: 'text-light-error',
+          badge: 'Rank #10',
+          title: 'Lost market differentiation mid-game',
+          body: 'After opening at #3, we drifted from what set RighTrack apart. Without sharp pricing or bold investments, we lost direction and fell to 10th.',
+          assumed: 'Opening at #3 in March meant our initial strategy could hold.',
+          reality: 'Rivals moved faster, and by May our P/L dropped to -6,261 EUR at #10.',
+          rule: 'Protect differentiation every round—early rank never guarantees retention.'
+        },
+        'pm-3': {
+          tag: 'TURNAROUND · ROUNDS 5–6',
+          tagClass: 'text-light-secondary',
+          badge: '-20–25% · #10 → #3',
+          title: 'Tested the obvious 20–25% discount',
+          body: 'We cut prices 20–25% across all 9 services regardless of tier—climbing #10 → #3 regionally (61,906 EUR profit, #25 global) with 253,675 EUR in lost sales.',
+          assumed: 'Blanket 20–25% discounts seemed too obvious to be the winning move.',
+          reality: 'Testing it unlocked massive demand and +52,672 EUR July profit.',
+          rule: 'Don’t overlook a plausible solution just because it seems too obvious.'
+        },
+        'pm-4': {
+          tag: 'LEADERSHIP · PIVOT',
+          tagClass: 'text-light-secondary',
+          badge: 'Flexibility',
+          title: 'Stay flexible and open to challenge',
+          body: 'Running RighTrack showed that initial assumptions can fail. Staying open-minded, welcoming challenge from teammates and data, and pivoting fast made the difference.',
+          assumed: 'Sticking to an initial thesis shows conviction.',
+          reality: 'Challenging our own assumptions with teammates saved the season.',
+          rule: 'Challenge your assumptions before the market forces you to.'
+        },
+        'pm-5': {
+          tag: 'DECISION-MAKING · GROWTH',
+          tagClass: 'text-light-secondary',
+          badge: 'System 1 → 2',
+          title: 'Outgrowing intuition with financial rigor',
+          body: 'Trusting System 1 intuition came naturally, so thorough financial analysis and detail checks felt alien at first—but staying competitive demanded backing every call with numbers.',
+          assumed: 'Quick intuitive calls (System 1) were enough to steer the agency.',
+          reality: 'Staying ahead required spreadsheet modeling and disciplined System 2 checks.',
+          rule: 'Use intuition to spot hypotheses, then verify them with numbers.'
+        },
+        'pm-6': {
+          tag: 'TEAMWORK · CO-CEOS',
+          tagClass: 'text-light-secondary',
+          badge: 'High Standards',
+          title: 'Elevated by co-CEOs’ spreadsheet precision',
+          body: 'Seeing one co-CEO model formulas effortlessly and another spot a single typo across hundreds of cells pushed me to sharpen my own analytical and communication standards.',
+          assumed: 'Rough spreadsheet checks wouldn’t noticeably affect round outcomes.',
+          reality: 'Teammates’ cell-level precision raised my analytical and communication game.',
+          rule: 'Work with people whose high standards pull yours higher.'
+        }
+      };
+
+      const pmFilters = Array.from(document.querySelectorAll('.pm-filter'));
+      const pmItems = Array.from(document.querySelectorAll('.pm-item'));
+      const pmTag = document.getElementById('pm-detail-tag');
+      const pmBadge = document.getElementById('pm-detail-badge');
+      const pmTitle = document.getElementById('pm-detail-title');
+      const pmBody = document.getElementById('pm-detail-body');
+      const pmAssumed = document.getElementById('pm-detail-assumed');
+      const pmReality = document.getElementById('pm-detail-reality');
+      const pmRule = document.getElementById('pm-detail-rule');
+      const pmPrev = document.getElementById('pm-prev');
+      const pmNext = document.getElementById('pm-next');
+
+      let activePmId = 'pm-1';
+      let activeFilter = 'all';
+
+      function renderPmDetail(id) {
+        const item = pmData[id];
+        if (!item) return;
+        activePmId = id;
+
+        pmTag.textContent = item.tag;
+        pmTag.classList.remove('text-light-error', 'text-light-secondary');
+        pmTag.classList.add(item.tagClass);
+        pmBadge.textContent = item.badge;
+        pmTitle.textContent = item.title;
+        pmBody.textContent = item.body;
+        pmAssumed.textContent = item.assumed;
+        pmReality.textContent = item.reality;
+        pmRule.textContent = item.rule;
+
+        pmItems.forEach((btn) => {
+          const isSelected = btn.getAttribute('data-pm-id') === id;
+          btn.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+          btn.classList.toggle('border-light-primary', isSelected);
+          btn.classList.toggle('bg-light-surface-container-low', isSelected);
+          btn.classList.toggle('border-light-outline-variant', !isSelected);
+          btn.classList.toggle('bg-light-surface-container-lowest', !isSelected);
+        });
+      }
+
+      function applyPmFilter(filter) {
+        activeFilter = filter;
+        pmFilters.forEach((btn) => {
+          const isSelected = btn.getAttribute('data-pm-filter') === filter;
+          btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+          btn.classList.toggle('border-light-primary', isSelected);
+          btn.classList.toggle('bg-light-primary', isSelected);
+          btn.classList.toggle('text-light-on-primary', isSelected);
+          btn.classList.toggle('border-light-outline-variant', !isSelected);
+          btn.classList.toggle('bg-light-surface-container-lowest', !isSelected);
+          btn.classList.toggle('text-light-on-surface-variant', !isSelected);
+        });
+
+        const visibleItems = [];
+        pmItems.forEach((btn) => {
+          const matches = filter === 'all' || btn.getAttribute('data-pm-cat') === filter;
+          if (matches) {
+            btn.removeAttribute('hidden');
+            visibleItems.push(btn);
+          } else {
+            btn.setAttribute('hidden', '');
+          }
+        });
+
+        if (visibleItems.length > 0 && !visibleItems.some((b) => b.getAttribute('data-pm-id') === activePmId)) {
+          renderPmDetail(visibleItems[0].getAttribute('data-pm-id'));
+        }
+      }
+
+      pmFilters.forEach((btn) => {
+        btn.addEventListener('click', () => applyPmFilter(btn.getAttribute('data-pm-filter')));
+      });
+
+      pmItems.forEach((btn) => {
+        btn.addEventListener('click', () => renderPmDetail(btn.getAttribute('data-pm-id')));
+      });
+
+      function stepPm(delta) {
+        const visible = pmItems.filter((b) => !b.hasAttribute('hidden'));
+        if (!visible.length) return;
+        const idx = visible.findIndex((b) => b.getAttribute('data-pm-id') === activePmId);
+        const nextIdx = (idx + delta + visible.length) % visible.length;
+        renderPmDetail(visible[nextIdx].getAttribute('data-pm-id'));
+      }
+
+      if (pmPrev) pmPrev.addEventListener('click', () => stepPm(-1));
+      if (pmNext) pmNext.addEventListener('click', () => stepPm(1));
+    })();
+  </script>
+
+
+</body></html>

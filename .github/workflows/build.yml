@@ -1,4 +1,4 @@
-name: Build and Deploy Eleventy Website
+name: Publish callmeChristine
 
 on:
   push:
